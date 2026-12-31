@@ -12,4 +12,6 @@ public class ModItems {
             DeferredRegister.createItems(Eclipse.MODID);
     public static final DeferredItem<net.minecraft.world.item.Item> RESONANT_SHARD =
             ITEMS.registerSimpleItem("resonant_shard");
+    public static final DeferredItem<net.minecraft.world.item.BlockItem> RESONANT_ORE =
+            ITEMS.registerSimpleBlockItem("resonant_ore",ModBlocks.RESONANT_ORE);
 }

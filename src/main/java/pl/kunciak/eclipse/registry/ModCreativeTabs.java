@@ -19,6 +19,7 @@ public class ModCreativeTabs {
                    .icon(()-> new ItemStack((ModItems.RESONANT_SHARD.get())))
                    .displayItems((paramaters,output)->{
                        output.accept(ModItems.RESONANT_SHARD.get());
+                       output.accept(ModItems.RESONANT_ORE.get());
                    })
                    .build()
            );

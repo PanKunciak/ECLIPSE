@@ -1,5 +1,7 @@
 
-{
-  "item.eclipse.resonant_shard": "Resonant Shard",
-  "itemGroup.eclipse": "ECLIPSE"
-}
+  {
+    "item.eclipse.resonant_shard": "Resonant Shard",
+    "block.eclipse.resonant_ore": "Resonant Ore",
+    "itemGroup.eclipse": "ECLIPSE"
+  }
+
