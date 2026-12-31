@@ -1,3 +1,4 @@
+
 {
   "type": "minecraft:block",
   "pools": [
@@ -5,10 +6,28 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "eclipse:resonant_shard"
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "condition": "minecraft:tool/can_silk_touch",
+              "name": "eclipse:resonant_ore"
+            },
+            {
+              "type": "minecraft:item",
+              "modifier": [
+                {
+                  "type": "minecraft:apply_bonus",
+                  "enchantment": "minecraft:fortune",
+                  "formula": "minecraft:ore_drops"
+                }
+              ],
+              "name": "eclipse:resonant_shard"
+            }
+          ]
         }
       ]
     }
-  ]
+  ],
+  "random_sequence": "eclipse:blocks/resonant_ore"
 }

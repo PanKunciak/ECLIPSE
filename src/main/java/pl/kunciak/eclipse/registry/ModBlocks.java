@@ -16,5 +16,6 @@ public class ModBlocks {
             BLOCKS.registerSimpleBlock(
                     "resonant_ore",()-> BlockBehaviour.Properties.of()
                             .strength(3.0F, 3.0F)
+                            .requiresCorrectToolForDrops()
             );
 }
