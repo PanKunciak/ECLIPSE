@@ -1,5 +1,5 @@
+
 {
-  "itemGroup.eclipse": "Example Mod Tab",
-  "block.eclipse.example_block": "Example Block",
-  "item.eclipse.example_item": "Example Item"
+  "item.eclipse.resonant_shard": "Resonant Shard",
+  "itemGroup.eclipse": "ECLIPSE"
 }
