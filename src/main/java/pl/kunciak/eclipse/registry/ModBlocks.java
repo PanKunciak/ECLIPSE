@@ -18,4 +18,10 @@ public class ModBlocks {
                             .strength(3.0F, 3.0F)
                             .requiresCorrectToolForDrops()
             );
+    public static final DeferredBlock<Block> RESONANT_SMELTER =
+            BLOCKS.registerSimpleBlock(
+                    "resonant_smelter",()-> BlockBehaviour.Properties.of()
+                            .strength(3.0F, 3.0F)
+                            .requiresCorrectToolForDrops()
+            );
 }

@@ -14,4 +14,8 @@ public class ModItems {
             ITEMS.registerSimpleItem("resonant_shard");
     public static final DeferredItem<net.minecraft.world.item.BlockItem> RESONANT_ORE =
             ITEMS.registerSimpleBlockItem("resonant_ore",ModBlocks.RESONANT_ORE);
+    public static final DeferredItem<net.minecraft.world.item.Item> RESONANT_INGOT =
+            ITEMS.registerSimpleItem("resonant_ingot");
+    public static final DeferredItem<net.minecraft.world.item.BlockItem> RESONANT_SMELTER =
+            ITEMS.registerSimpleBlockItem("resonant_smelter",ModBlocks.RESONANT_SMELTER);
 }
