@@ -17,5 +17,5 @@ public class ModItems {
     public static final DeferredItem<net.minecraft.world.item.Item> RESONANT_INGOT =
             ITEMS.registerSimpleItem("resonant_ingot");
     public static final DeferredItem<net.minecraft.world.item.BlockItem> RESONANT_SMELTER =
-            ITEMS.registerSimpleBlockItem("resonant_smelter",ModBlocks.RESONANT_SMELTER);
+            ITEMS.registerSimpleBlockItem("resonant_smelter", ModBlocks.RESONANT_SMELTER);
 }
